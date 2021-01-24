@@ -1,7 +1,7 @@
+for gamewatcher : 
 
-
-
-for gamewatcher : public class Program
+```c#
+public class Program
     {
         public static void Main(string[] args)
         {
@@ -32,3 +32,4 @@ for gamewatcher : public class Program
                     webBuilder.UseStartup<Startup>();
                 });
     }
+```
